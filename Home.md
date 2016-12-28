@@ -8,9 +8,9 @@ Install mongoDB
 
 3 command=> cd mongo/bin
 
-4 RUN DB SERVER=> ./mongo --dbpath ~/mongo-data
+4 RUN DB SERVER=> ./mongod --dbpath ~/mongo-data
 
-5 to run mongo command => ./mongo
+5 to run mongo command => ./mongod
 
 or you may download https://robomongo.org/  for db interface
 
